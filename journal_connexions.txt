@@ -1,0 +1,7 @@
+[2026-11-28 12:54:47] Connexion ouverte vers Serveur X
+[2026-11-28 12:54:47] Operation lancee sur Serveur X
+[2026-11-28 12:54:47] Connexion fermee pour Serveur X
+[2026-11-28 12:54:47] Connexion ouverte vers Base Y
+[2026-11-28 12:54:47] Debut traitement sur Base Y
+[2026-11-28 12:54:47] Erreur sur Base Y : RuntimeError - Panne reseau simulee
+[2026-11-28 12:54:47] Connexion fermee pour Base Y

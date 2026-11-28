@@ -1,0 +1,8 @@
+[2026-11-28 12:58:24] Debut du lot - lecture de 'operations.csv'
+[2026-11-28 12:58:24] Debut d'operation ligne 1 : op1 | importer_utilisateurs
+[2026-11-28 12:58:24] Fin operation ligne 1 -> resultat : OP1 | IMPORTER_UTILISATEURS
+[2026-11-28 12:58:24] Debut d'operation ligne 2 : op2 | calculer_statistiques
+[2026-11-28 12:58:24] Fin operation ligne 2 -> resultat : OP2 | CALCULER_STATISTIQUES
+[2026-11-28 12:58:24] Debut d'operation ligne 3 : op3 | envoyer_rapport
+[2026-11-28 12:58:24] Fin operation ligne 3 -> resultat : OP3 | ENVOYER_RAPPORT
+[2026-11-28 12:58:24] Fin du lot sans erreur
